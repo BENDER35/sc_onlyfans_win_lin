@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+8fd2211dc2e766f6a45f2f2d5c65a7a28dcd24af239ac31578ef37a9486f2c36  sc_onlyfans_win_lin_v1.0.0.zip
+53efb947e1db47b51e9d951febe2703c0fbc8706be251abe2e17ba5a3e36f212  install_onlyfans.ps1
